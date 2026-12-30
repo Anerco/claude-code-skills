@@ -2146,6 +2146,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[gxlarson/splytters](https://github.com/gxlarson/splytters/tree/main/skills/splytters)** - Embedding-based adversarial, overlap, balanced, and curriculum data splits for Python
 - **[popnow-ai/popnow-skills](https://github.com/popnow-ai/popnow-skills)** - AI video, image, music, and speech generation with USD quotes
 - **[birdeye-so/birdeye-data-ai](https://github.com/birdeye-so/birdeye-data-ai/tree/main/packages/birdeye-skills)** - Official Birdeye Data skills for token and wallet research
+- **[outprinted/outprinted](https://github.com/outprinted/outprinted/tree/main/plugin/skills/outprinted)** - Parametric build123d CAD, print checks, and OrcaSlicer 2.4.2 slicing
 
 </details>
 
